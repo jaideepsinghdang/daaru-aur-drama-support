@@ -57,9 +57,9 @@
     <h3>Room Code</h3>
     <p>For online games, Firebase Authentication assigns an anonymous player ID. We use Google Cloud Firestore to sync that ID, your chosen display name, token, room code, connection times, turns, question history and scores. Players who join the room can see game activity and display names. Use a nickname and share the code only with people you trust.</p>
     <h3>Deck purchases</h3>
-    <p>Where paid decks are available, Apple handles payment. The app checks your App Store purchases when it opens or resumes. It uses an anonymous Firebase ID to send the product ID and Apple-signed transaction to our verification service for purchases and restores. The app saves unlocked deck IDs on your device. We do not receive your payment card details.</p>
+    <p>Apple handles payments. The app checks your purchases on your device with StoreKit at launch, when you return to the game and when you buy or restore decks. The app saves unlocked deck IDs on your device for offline play. We do not receive your payment card details or send purchase receipts to Firebase.</p>
     <h3>Service providers</h3>
-    <p>Apple and Google Firebase process information needed to deliver purchases and online features. This may include network addresses and technical logs. We do not sell player data, run ads or track you across other apps.</p>
+    <p>Apple processes purchases. Google Firebase supports Room Code games. This may include network addresses and technical logs. We do not sell player data, run ads or track you across other apps.</p>
     <h3>Retention and deletion</h3>
     <p>Room records can remain in Firestore until removed. There is no automatic expiry when a game ends. Leaving a room or deleting the app does not erase those records. To request access or deletion, email the contact above with your nickname, approximate game date and room code if known. We may need more information to identify the correct records. Never send passwords, payment details or verification codes. Apple maintains its own purchase history.</p>
     <h3>More information</h3>
